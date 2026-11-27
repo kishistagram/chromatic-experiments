@@ -1,0 +1,47 @@
+{
+  "_resourceType": "scene",
+  "id": "12f07015-0a42-504a-8d39-3f689e13ad3a",
+  "_index": 0,
+  "type": "TOPDOWN",
+  "name": "Tea Garden",
+  "symbol": "scene_start",
+  "x": 0,
+  "y": 0,
+  "width": 20,
+  "height": 18,
+  "backgroundId": "1e5f9d6a-bdbc-43e6-8c34-22f5bb5dea05",
+  "tilesetId": "",
+  "colorModeOverride": "none",
+  "paletteIds": [
+    "default-bg-1",
+    "default-bg-2",
+    "default-bg-3",
+    "default-bg-4",
+    "default-bg-5",
+    "default-bg-6",
+    "dmg",
+    "default-ui"
+  ],
+  "spritePaletteIds": [
+    "44ce86f9-cd04-4af6-9b0c-896e90d151dc",
+    "c0f2cf29-0b59-4739-905e-6b4e98c8a2c8",
+    "a6cb5550-565f-4c10-b7df-41b340128cae"
+  ],
+  "autoFadeSpeed": 1,
+  "script": [
+    {
+      "id": "6c430927-0a24-4380-8df3-1fc2a6bc6ea7",
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "SUIKA TEA TRAIL",
+          "Tea is to the north.\nFace an item and\npress A to use it."
+        ]
+      }
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": [],
+  "collisions": "0f15+0012+0f2+005+0f8+005+0f2+005+0f8+002+0f2+00!0f2+00!0f2+002+0f8+003+0f4+00!0f!0010+0f2+006+0f!004+0f!006+0f2+0012+0f2+0012+0f2+00b+0f3+00!0f2+00!0f2+00b+0f3+00!0f2+00!0f2+00b+0f3+00!0f2+00!0f2+00b+0f3+00!0f2+00!0f2+002+0f2+009+0f2+003+0f2+006+0f!003+0f!003+0f!003+0f2+0012+0f2+0012+0f15+"
+}

@@ -1,0 +1,129 @@
+{
+  "_resourceType": "sprite",
+  "id": "cf5e1df9-6b5e-411f-8795-02a09b67bab0",
+  "name": "Senbei",
+  "symbol": "sprite_senbei",
+  "states": [
+    {
+      "id": "7bda9f96-e121-4bd1-bec0-a23a2cdb00f5",
+      "name": "",
+      "animationType": "fixed",
+      "flipLeft": false,
+      "animations": [
+        {
+          "id": "71d1b717-0218-4a9d-883e-43760ce0a0ce",
+          "frames": [
+            {
+              "id": "db2a766e-9142-4f6d-a7fb-ca70a085f429",
+              "tiles": [
+                {
+                  "id": "cb1b2196-1c61-4e49-89d5-0b392bd01885",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 1,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "d6692d60-cc9b-4887-bf05-fb2dc6702d1f",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 1,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bda17a3e-895b-448d-9739-819d1b563baf",
+          "frames": [
+            {
+              "id": "b8c5ec16-ed93-43dc-b275-99dd5bdf7644",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "9a30f999-d58d-4772-8b88-b03d10740e45",
+          "frames": [
+            {
+              "id": "8b905b6c-f07b-4333-9744-8e8ace6949cd",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "983697be-1a4a-4636-8e7b-bc9629c9ba50",
+          "frames": [
+            {
+              "id": "c3df077c-f3d9-4282-9a39-e979422e6370",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "41a00ce1-0dd0-4d70-a5a1-cd0d412ef546",
+          "frames": [
+            {
+              "id": "309ad947-2a1b-4ba5-81b1-aace6b52d5b2",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "77de9634-6e12-400d-9ad4-26df38ee7c59",
+          "frames": [
+            {
+              "id": "eab99a5f-c6a0-42ff-a62d-fce4747b9a1b",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "45274ba8-ef24-4513-be8c-32a01fc04a2f",
+          "frames": [
+            {
+              "id": "ee61e687-c0ff-4924-9e72-71f7d6f9040f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "0918aa05-5d53-4e04-8c85-b8446b85d1d6",
+          "frames": [
+            {
+              "id": "42de285c-1ccf-4774-b57c-22b5c4d5db42",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 2,
+  "canvasOriginX": 0,
+  "canvasOriginY": 0,
+  "canvasWidth": 16,
+  "canvasHeight": 16,
+  "boundsX": 0,
+  "boundsY": -8,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "senbei.png",
+  "width": 16,
+  "height": 16,
+  "checksum": "d6466bac9b5293d6290d256193c8377137d539d7"
+}

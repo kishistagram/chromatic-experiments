@@ -1,0 +1,96 @@
+{
+  "_resourceType": "actor",
+  "_index": 5,
+  "id": "27c8044c-bcfb-4f16-a483-62a19f7e1517",
+  "symbol": "actor_garden_5",
+  "name": "Rice cracker 5",
+  "x": 3,
+  "y": 15,
+  "coordinateType": "tiles",
+  "spriteSheetId": "cf5e1df9-6b5e-411f-8795-02a09b67bab0",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "script": [
+    {
+      "id": "9011ebbc-8841-4f16-abb7-5e527e65f175",
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "variable",
+          "value": "5"
+        }
+      },
+      "children": {
+        "true": [],
+        "false": [
+          {
+            "id": "e3bd3ac9-3f95-4b75-9b1c-986248fda39d",
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "5",
+              "value": {
+                "type": "number",
+                "value": 1
+              }
+            }
+          },
+          {
+            "id": "525eb179-162e-4893-870d-481b482bcf0f",
+            "command": "EVENT_INC_VALUE",
+            "args": {
+              "variable": "0"
+            }
+          },
+          {
+            "id": "40ae80bd-4f9f-4838-9528-12225556f4bb",
+            "command": "EVENT_ACTOR_HIDE",
+            "args": {
+              "actorId": "$self$"
+            }
+          },
+          {
+            "id": "1e8e7475-dbdb-4f52-9391-0c7405da6bb1",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "Crunch!\nRice crackers\n$00$ / 6"
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "startScript": [
+    {
+      "id": "81280505-635f-4329-ac48-a906ac43c4dc",
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "variable",
+          "value": "5"
+        }
+      },
+      "children": {
+        "true": [
+          {
+            "id": "b41d1824-cbc8-4688-9020-98c40a716e55",
+            "command": "EVENT_ACTOR_HIDE",
+            "args": {
+              "actorId": "$self$"
+            }
+          }
+        ],
+        "false": []
+      }
+    }
+  ],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": []
+}

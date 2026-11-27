@@ -1,0 +1,129 @@
+{
+  "_resourceType": "sprite",
+  "id": "7b6fe94d-abd0-4d22-97b9-b670d0b8631a",
+  "name": "Teacup",
+  "symbol": "sprite_teacup",
+  "states": [
+    {
+      "id": "7c523f7c-1a76-475b-ac0b-01b071276149",
+      "name": "",
+      "animationType": "fixed",
+      "flipLeft": false,
+      "animations": [
+        {
+          "id": "b75ddbc9-5d5b-4088-a498-5ce40bb35377",
+          "frames": [
+            {
+              "id": "0dda303d-64b9-4fe1-98ad-d86733f25f15",
+              "tiles": [
+                {
+                  "id": "99d18d6b-5a9a-49ae-8cb2-c9fc4ef584d4",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 2,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "46a8b4eb-0d7a-4d82-87ae-726b8064ed4c",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 2,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "9a2ed1ac-653e-46e7-9af4-5f31a490357e",
+          "frames": [
+            {
+              "id": "04aae938-cea6-45ab-85db-cdfffd91f8e7",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "691afcf2-bb4f-4ea2-ad0c-c4c7a110b308",
+          "frames": [
+            {
+              "id": "7c141801-f2be-4e86-9b5d-88b08b548183",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c86928b6-ec20-4a54-b1c2-50f9bc0335e1",
+          "frames": [
+            {
+              "id": "ec4b44dd-b525-46f6-a22d-0090066e2af1",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "878f203b-ea2b-4546-86d4-fbb3b5e65649",
+          "frames": [
+            {
+              "id": "544639a8-ba3a-4fd8-a73f-6531f256ed74",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "15f3a664-e82c-4eb1-9c6c-035f3f484af1",
+          "frames": [
+            {
+              "id": "661aa489-0a70-4569-bd2c-42e603f83039",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ed0a4d43-e939-45c7-aad0-604fd3561dc7",
+          "frames": [
+            {
+              "id": "a5278eca-3e9b-44a7-91e8-0cc82c997448",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "d3caea7f-8996-4be3-913a-7dcfe4d90ddb",
+          "frames": [
+            {
+              "id": "01a7840a-67e9-4ece-85f8-1fda07af3de1",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 2,
+  "canvasOriginX": 0,
+  "canvasOriginY": 0,
+  "canvasWidth": 16,
+  "canvasHeight": 16,
+  "boundsX": 0,
+  "boundsY": -8,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "teacup.png",
+  "width": 16,
+  "height": 16,
+  "checksum": "ecbfb9a2ee317581996149db3f299fc570977cbf"
+}

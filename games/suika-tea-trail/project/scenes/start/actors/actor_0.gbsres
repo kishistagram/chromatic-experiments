@@ -1,0 +1,206 @@
+{
+  "_resourceType": "actor",
+  "_index": 0,
+  "id": "813f6f4d-37f9-47c8-beff-bbfd6fb4cbca",
+  "symbol": "actor_garden_0",
+  "name": "Tea Counter",
+  "x": 9,
+  "y": 5,
+  "coordinateType": "tiles",
+  "spriteSheetId": "7b6fe94d-abd0-4d22-97b9-b670d0b8631a",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "script": [
+    {
+      "id": "1cb49d65-b2cf-4888-be1c-a196ce7d6605",
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "variable",
+          "value": "7"
+        }
+      },
+      "children": {
+        "true": [
+          {
+            "id": "00d50115-2c3d-4560-8bb8-36b40e01dfc1",
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "gte",
+                "valueA": {
+                  "type": "variable",
+                  "value": "0"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 3
+                }
+              }
+            },
+            "children": {
+              "true": [
+                {
+                  "id": "a480c01c-1454-4041-9920-5de93b014c84",
+                  "command": "EVENT_IF",
+                  "args": {
+                    "condition": {
+                      "type": "variable",
+                      "value": "8"
+                    }
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "id": "23a60206-0783-4f33-9e77-dd5b19ddc172",
+                        "command": "EVENT_IF",
+                        "args": {
+                          "condition": {
+                            "type": "gte",
+                            "valueA": {
+                              "type": "variable",
+                              "value": "0"
+                            },
+                            "valueB": {
+                              "type": "number",
+                              "value": 6
+                            }
+                          }
+                        },
+                        "children": {
+                          "true": [
+                            {
+                              "id": "41525cab-b057-42d0-a36d-c99b838fd59c",
+                              "command": "EVENT_IF",
+                              "args": {
+                                "condition": {
+                                  "type": "variable",
+                                  "value": "9"
+                                }
+                              },
+                              "children": {
+                                "true": [
+                                  {
+                                    "id": "d778b556-9e9a-4a44-a86f-a319cef19984",
+                                    "command": "EVENT_TEXT",
+                                    "args": {
+                                      "text": [
+                                        "A sip of matcha.\nThe garden rests."
+                                      ]
+                                    }
+                                  }
+                                ],
+                                "false": [
+                                  {
+                                    "id": "fe86801a-84e0-4535-89d7-8ef2c7a8e124",
+                                    "command": "EVENT_SET_VALUE",
+                                    "args": {
+                                      "variable": "9",
+                                      "value": {
+                                        "type": "number",
+                                        "value": 1
+                                      }
+                                    }
+                                  },
+                                  {
+                                    "id": "7c346aac-24ba-4a36-a449-11f8e948da86",
+                                    "command": "EVENT_TEXT",
+                                    "args": {
+                                      "text": [
+                                        "Matcha unlocked!\nAll 6 found.\nYou take a sip."
+                                      ]
+                                    }
+                                  }
+                                ]
+                              }
+                            }
+                          ],
+                          "false": [
+                            {
+                              "id": "0b094cfc-94b3-4bf8-a448-33da9d22dbd3",
+                              "command": "EVENT_TEXT",
+                              "args": {
+                                "text": [
+                                  "A sip of green tea.\nFind 6 for matcha."
+                                ]
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ],
+                    "false": [
+                      {
+                        "id": "53e422dc-5966-4959-84a6-8446116b918a",
+                        "command": "EVENT_SET_VALUE",
+                        "args": {
+                          "variable": "8",
+                          "value": {
+                            "type": "number",
+                            "value": 1
+                          }
+                        }
+                      },
+                      {
+                        "id": "c3168a94-fa7d-4cfa-ac9f-b4416af0f479",
+                        "command": "EVENT_TEXT",
+                        "args": {
+                          "text": [
+                            "Green tea unlocked!\nYou take a sip.\nFind 6 for matcha."
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ],
+              "false": [
+                {
+                  "id": "4b3076ad-ebc3-46c9-8978-170a2b5d2bfd",
+                  "command": "EVENT_TEXT",
+                  "args": {
+                    "text": [
+                      "Cold barley tea.\nBring 3 crackers\nfor green tea."
+                    ]
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "false": [
+          {
+            "id": "ce9a5bcc-e27f-4a0f-bb43-ba888c617458",
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "7",
+              "value": {
+                "type": "number",
+                "value": 1
+              }
+            }
+          },
+          {
+            "id": "9890cf09-53a2-4513-a109-73bb628f4236",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "Cold barley tea.\nFind rice crackers\naround the garden.",
+                "3 for green tea.\n6 for matcha."
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "startScript": [],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": []
+}

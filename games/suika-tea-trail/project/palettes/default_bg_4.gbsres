@@ -1,0 +1,18 @@
+{
+  "_resourceType": "palette",
+  "id": "default-bg-4",
+  "name": "Default BG 4",
+  "colors": [
+    "F6D9A3",
+    "D5866D",
+    "AA5361",
+    "633957"
+  ],
+  "defaultName": "Default BG 4",
+  "defaultColors": [
+    "B8D0D0",
+    "D880D8",
+    "8000A0",
+    "380000"
+  ]
+}

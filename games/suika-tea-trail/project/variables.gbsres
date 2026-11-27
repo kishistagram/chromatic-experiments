@@ -1,0 +1,56 @@
+{
+  "_resourceType": "variables",
+  "variables": [
+    {
+      "id": "0",
+      "name": "Rice crackers",
+      "symbol": "var_garden_0"
+    },
+    {
+      "id": "1",
+      "name": "Cracker 1 collected",
+      "symbol": "var_garden_1"
+    },
+    {
+      "id": "2",
+      "name": "Cracker 2 collected",
+      "symbol": "var_garden_2"
+    },
+    {
+      "id": "3",
+      "name": "Cracker 3 collected",
+      "symbol": "var_garden_3"
+    },
+    {
+      "id": "4",
+      "name": "Cracker 4 collected",
+      "symbol": "var_garden_4"
+    },
+    {
+      "id": "5",
+      "name": "Cracker 5 collected",
+      "symbol": "var_garden_5"
+    },
+    {
+      "id": "6",
+      "name": "Cracker 6 collected",
+      "symbol": "var_garden_6"
+    },
+    {
+      "id": "7",
+      "name": "Barley served",
+      "symbol": "var_garden_7"
+    },
+    {
+      "id": "8",
+      "name": "Green unlocked",
+      "symbol": "var_garden_8"
+    },
+    {
+      "id": "9",
+      "name": "Matcha unlocked",
+      "symbol": "var_garden_9"
+    }
+  ],
+  "constants": []
+}
